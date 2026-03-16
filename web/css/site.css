@@ -1,0 +1,239 @@
+main > .container {
+    padding: 70px 15px 20px;
+}
+
+.footer {
+    font-size: .9em;
+    height: 60px;
+}
+
+.footer > .container {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.not-set {
+    color: #c55;
+    font-style: italic;
+}
+
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+    background: transparent;
+}
+
+a.asc:after {
+    border-bottom: solid 7px #0a0f1e;
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px #0a0f1e;
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
+}
+
+.hint-block {
+    display: block;
+    margin-top: 5px;
+    color: #999;
+}
+
+.error-summary {
+    color: #a94442;
+    background: #fdf7f7;
+    border-left: 3px solid #eed3d7;
+    padding: 10px 20px;
+    margin: 0 0 15px 0;
+}
+
+.nav li > form > button.logout {
+    padding-top: 7px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+@media(max-width:767px) {
+    .nav li > form > button.logout {
+        display: block;
+        text-align: left;
+        width: 100%;
+        padding: 10px 0;
+    }
+}
+
+.nav > li > form > button.logout:focus,
+.nav > li > form > button.logout:hover {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.nav > li > form > button.logout:focus {
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+:root {
+    --bg:        #f0f4fa;
+    --surface:   #ffffff;
+    --border:    #d0d8e8;
+    --ink:       #0a0f1e;
+    --ink-muted: #5a6478;
+    --accent:    #1a56db;
+    --success:   #dff0ea;
+    --success-ink: #1a4a38;
+    --danger:    #fce8e3;
+    --danger-ink: #8c2a18;
+    --radius:    6px;
+    --radius-lg: 12px;
+}
+
+body {
+    background-color: var(--bg);
+    font-family: 'Nunito', sans-serif;
+    font-weight: 400;
+    color: var(--ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.navbar {
+    background-color: var(--ink) !important;
+    border-bottom: 3px solid var(--accent);
+}
+
+.navbar-brand {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    color: #fff !important;
+}
+
+.footer, #footer {
+    background: #e8ecf2 !important;
+    color: #5a6478;
+}
+
+.btn {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 600;
+    font-size: 0.82rem;
+    border-radius: var(--radius);
+    transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+}
+
+.btn-outline-secondary {
+    border: 1.5px solid var(--ink);
+    color: var(--ink);
+    background: transparent;
+}
+
+.btn-outline-secondary:hover {
+    background: #e8f0fd;
+    color: #1a56db;
+    border-color: #1a56db;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(26, 86, 219, 0.15);
+}
+
+.card {
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    transition: transform 0.18s, box-shadow 0.18s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 4px 8px 0 var(--border);
+}
+
+.card-title {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+}
+
+.card-body p {
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+}
+
+.card-footer {
+    background: var(--bg);
+    border-top: 1.5px solid var(--border);
+}
+
+.assignments-index h1,
+.teachers-index h1,
+.subjects-index h1,
+.site-adminmain h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 0.4rem;
+    margin-bottom: 2rem;
+    display: inline-block;
+}
+
+.badge.bg-secondary {
+    background: #e8f0fd !important;
+    color: #1a56db !important;
+    font-size: 0.72rem;
+    border-radius: 20px;
+    padding: 3px 10px;
+    border: 1px solid #c2d4f8;
+}
+
+.card.border-secondary {
+    border: 1.5px solid var(--border) !important;
+    border-radius: var(--radius-lg);
+    box-shadow: 6px 10px 0 var(--border);
+}
+
+.form-label {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+}
+
+.form-control {
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    font-size: 0.92rem;
+    padding: 0.55rem 0.85rem;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.form-control:focus {
+    border-color: var(--accent);
+    box-shadow: 2px 2px 0 #93b8f8;
+    background: #fff;
+    outline: none;
+}
+
+.control-label {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+}
